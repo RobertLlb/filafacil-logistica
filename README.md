@@ -60,3 +60,11 @@ o modelo Gemini, com base nos dados reais do banco.
 Configure a chave em um arquivo .env: GEMINI_API_KEY=sua_chave
 
 A chave pode ser criada gratuitamente no Google AI Studio https://aistudio.google.com/api-keys .
+
+
+## RAG com documentos
+
+Endpoint POST /assistente/documentos responde perguntas a partir dos
+arquivos .txt da pasta documentos, citando as fontes usadas.
+Se a resposta não estiver nos documentos, o assistente informa
+que não encontrou em vez de inventar.
