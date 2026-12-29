@@ -51,3 +51,12 @@ Documentação interativa: http://127.0.0.1:8000/docs
 Endpoints: GET /coletas, POST /coletas, PATCH /coletas/{id}/status,
 DELETE /coletas/{id} e GET /resumo.
 
+
+## Assistente de IA
+
+Endpoint POST /assistente responde perguntas sobre as coletas usando
+o modelo Gemini, com base nos dados reais do banco.
+
+Configure a chave em um arquivo .env: GEMINI_API_KEY=sua_chave
+
+A chave pode ser criada gratuitamente no Google AI Studio https://aistudio.google.com/api-keys .

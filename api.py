@@ -1,5 +1,8 @@
 from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel
+from assistente import perguntar_ia
+
+
 
 import integracao
 import service
@@ -17,6 +20,9 @@ class ColetaEntrada(BaseModel):
 
 class StatusEntrada(BaseModel):
     status: str
+
+class PerguntaEntrada(BaseModel):
+    pergunta: str
 
 
 def coleta_para_dict(coleta):
@@ -79,3 +85,12 @@ def deletar_coleta(coleta_id: int):
 @app.get("/resumo")
 def resumo():
     return service.resumo_operacional()
+
+
+
+@app.post("/assistente")
+def assistente(dados: PerguntaEntrada):
+    coletas = service.listar_coletas()
+    contexto = "\n".join(str(coleta) for coleta in coletas)
+    resposta = perguntar_ia(dados.pergunta, contexto)
+    return {"pergunta": dados.pergunta, "resposta": resposta}
