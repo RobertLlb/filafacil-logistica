@@ -2,7 +2,7 @@ from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel
 from assistente import perguntar_ia
 from rag import responder_com_documentos
-
+from agente import conversar_com_agente
 
 import integracao
 import service
@@ -106,3 +106,11 @@ def assistente_documentos(dados: PerguntaEntrada):
     resultado = responder_com_documentos(dados.pergunta)
 
     return {"pergunta": dados.pergunta, **resultado}
+
+
+
+
+@app.post("/agente")
+def agente(dados: PerguntaEntrada):
+    resposta = conversar_com_agente(dados.pergunta)
+    return {"pergunta": dados.pergunta, "resposta": resposta}
