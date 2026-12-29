@@ -1,5 +1,5 @@
 import service
-
+import integracao
 
 def ler_numero(mensagem):
     while True:
@@ -27,14 +27,19 @@ def menu():
         print("5 - Buscar por cliente")
         print("6 - Atualizar status")
         print("7 - Deletar coleta")
-        print("8 - Sair")
+        print("8 - Resumo operacional")
+        print("9 - Sair")
 
         opcao = input("Escolha uma opção: ")
 
         try:
             if opcao == "1":
                 nome = input("Nome do cliente: ")
-                endereco = input("Endereço: ")
+                cep = input("CEP da coleta: ")
+                endereco_base = integracao.buscar_endereco_por_cep(cep)
+                numero = input("Número e complemento: ")
+                endereco = f"{endereco_base}, {numero}"
+                print(f"Endereço montado: {endereco}")
                 pacotes = ler_numero("Quantidade de pacotes: ")
                 prioridade = input("Prioridade (baixa/media/alta): ").lower()
                 coleta = service.cadastrar_coleta(nome, endereco, pacotes, prioridade)
@@ -60,6 +65,16 @@ def menu():
                 service.remover_coleta(coleta_id)
                 print("Coleta deletada.")
             elif opcao == "8":
+                resumo = service.resumo_operacional()
+                print(f"Total de coletas: {resumo['total_coletas']}")
+                print(f"Total de pacotes: {resumo['total_pacotes']}")
+                print("Por status:")
+                for status, quantidade in resumo["por_status"].items():
+                    print(f"  {status}: {quantidade}")
+                print("Por prioridade:")
+                for prioridade, quantidade in resumo["por_prioridade"].items():
+                    print(f"  {prioridade}: {quantidade}")
+            elif opcao == "9":
                 print("Até logo!")
                 break
             else:

@@ -28,3 +28,11 @@ Instale a dependência: py -m pip install sqlalchemy
 Execute: py main.py
 
 O banco filafacil.db é criado automaticamente na primeira execução.
+
+## Módulo 2 — Integração e testes
+- Cadastro enriquecido com consulta de CEP na API pública ViaCEP
+- Resumo operacional com totais por status e prioridade
+- Testes unitários das regras de negócio com pytest
+- Desenvolvimento em branch com Pull Request
+
+Para rodar os testes: py -m pytest -v
