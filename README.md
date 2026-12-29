@@ -26,20 +26,24 @@ de linguagem sobre dados reais.
 - SQLAlchemy — ORM sobre SQLite
 - Google Gemini — modelo de linguagem e embeddings
 - Requests — integração com APIs externas
-- Pytest — 12 testes automatizados
+- Pytest — 75 testes automatizados isolados
 
 ## Arquitetura
 
-O projeto é organizado em camadas, com responsabilidades separadas:
+| Pasta | Responsabilidade |
+|---|---|
+| filafacil/controllers/ | Terminal e API HTTP |
+| filafacil/services/ | Regras de negócio e validações |
+| filafacil/persistence/ | Modelo ORM, sessão e consultas |
+| filafacil/integrations/ | ViaCEP |
+| filafacil/ai/ | Gemini, RAG e agente |
+| tests/ | Testes isolados de banco e chave reais |
+| docs/ | Enunciados e planejamento acadêmico |
+| documentos/ | Base de conhecimento operacional |
 
-- `main.py` — interface de terminal com menu interativo
-- `api.py` — endpoints REST reaproveitando as mesmas regras
-- `service.py` — regras de negócio e validações
-- `repository.py` — único acesso ao banco de dados
-- `models.py` — tabela de coletas mapeada no ORM
-- `integracao.py` — consulta de CEP na ViaCEP
-- `assistente.py` — chamadas ao modelo Gemini
-- `rag.py` — busca semântica em documentos com similaridade de cosseno
+main.py e api.py continuam como pontos de entrada. Banco e .env permanecem na raiz.
+Consulte [requisitos e arquitetura](docs/00-ESTRUTURA-E-REQUISITOS.md) para os PDFs da trilha,
+a matriz de aderência e o plano de evolução.
 
 ## Endpoints da API
 
@@ -52,6 +56,7 @@ O projeto é organizado em camadas, com responsabilidades separadas:
 | GET | `/resumo` | Resumo operacional |
 | POST | `/assistente` | Pergunta sobre as coletas respondida por IA |
 | POST | `/assistente/documentos` | Pergunta respondida a partir dos documentos, com fontes |
+| POST | `/agente` | Agente operacional consultivo; atualize status explicitamente pela API |
 
 ## Como rodar
 
@@ -81,6 +86,7 @@ O banco `filafacil.db` é criado automaticamente na primeira execução.
 
 ## Testes
 
+    py -m pip install -r requirements-dev.txt
     py -m pytest -v
 
 Os testes cobrem validações de cadastro, filtros, resumo
@@ -101,3 +107,35 @@ sem depender de rede nem do banco real.
 Robert Barbosa — projeto de transição para tecnologia,
 unindo experiência industrial com desenvolvimento de software
 e IA aplicada.
+
+## Central acadêmica e acompanhamento
+
+A execução local contém os dez módulos sem duplicar o projeto. Os módulos 1 e 2
+possuem modo JSON independente; o banco SQLite existente continua no terminal principal.
+
+    python -m filafacil
+    python -m filafacil painel
+    python -m filafacil testar
+
+Painel local: [docs/ACOMPANHAMENTO.html](docs/ACOMPANHAMENTO.html).
+O painel mostra o resultado observado dos testes e o estado individual dos módulos.
+
+| Laboratório | Comando |
+|---|---|
+| 01 básico / 02 intermediário / 04 design | python -m filafacil basico / intermediario |
+| 03 ORM | python -m filafacil banco |
+| 05 manifestos/CI | python -m filafacil manifestos |
+| 06 inferência | python -m filafacil inferencia |
+| 07 prompts | python -m filafacil prompts |
+| 08/09 backend local (Swagger em http://127.0.0.1:8001/docs) | python -m filafacil backend |
+| 09 simulação de blue-green/rollback | python -m filafacil bluegreen |
+| 10 storage local com relatório sintético | python -m filafacil cloud |
+
+A busca acadêmica local está disponível em POST /estudos/buscar no servidor original.
+Não utiliza Gemini nem envia os PDFs. O agente operacional é consultivo; mudanças
+de status são feitas explicitamente pela interface ou PATCH /coletas/{id}/status.
+
+**Limites:** 75 testes locais aprovados em 29/12/2026. Inferência e prompts são mocks
+determinísticos, blue-green é simulação, CI está configurado mas ainda não executado
+no GitHub. Cloud real, comparação de modelos reais e publicação dependem de
+autorização e validação posterior. Nada foi publicado nem enviado a provedor.

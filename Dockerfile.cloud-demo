@@ -1,0 +1,13 @@
+# Imagem acadêmica restrita: sem cópia de banco, .env, PDFs, manual ou credenciais.
+FROM python:3.14-slim
+WORKDIR /app
+COPY requirements-cloud.txt .
+RUN pip install --no-cache-dir -r requirements-cloud.txt
+COPY filafacil/__init__.py filafacil/config.py ./filafacil/
+COPY filafacil/cloud ./filafacil/cloud
+COPY filafacil/manifestos ./filafacil/manifestos
+ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1 PORT=8000
+EXPOSE 8000
+RUN useradd --create-home appuser
+USER appuser
+CMD ["sh", "-c", "exec python -m uvicorn filafacil.cloud.app:app --host 0.0.0.0 --port ${PORT:-8000}"]

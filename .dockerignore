@@ -1,0 +1,10 @@
+# Reduz o contexto de build e impede que dados privados sejam enviados ao build.
+.git
+.env*
+*.db*
+docs/
+documentos/
+runtime/
+**/__pycache__/
+.pytest_cache/
+.venv/

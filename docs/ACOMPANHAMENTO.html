@@ -1,0 +1,79 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="refresh" content="30"><title>FilaFácil | Evolução</title>
+<style>
+:root{--bg:#0b1220;--panel:#142033;--line:#2a3a55;--text:#f1f5f9;--muted:#afbdd1;--green:#5ee4aa;--blue:#7ab5ff;--amber:#f7c267}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:15px/1.55 system-ui,Segoe UI,sans-serif}main{max-width:1370px;margin:auto;padding:30px 24px 60px}header{display:flex;justify-content:space-between;align-items:flex-start;gap:20px;border-bottom:1px solid var(--line);padding-bottom:22px}.brand{font-size:12px;text-transform:uppercase;letter-spacing:2px;color:var(--blue);font-weight:800}h1{font-size:clamp(28px,4vw,44px);line-height:1.15;margin:8px 0}p{margin:8px 0;color:var(--muted)}.live{border:1px solid var(--line);padding:9px 13px;border-radius:8px;white-space:nowrap;color:var(--green)}.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:24px 0}.metric{padding:19px;background:var(--panel);border:1px solid var(--line);border-radius:12px}.metric strong{display:block;font-size:30px;line-height:1.1;margin:4px 0 7px}.metric small{color:var(--muted)}.notice{border:1px solid #775d30;background:#251e18;padding:14px 16px;border-radius:10px;color:var(--amber)}.filters{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:24px 0 12px}button{font:inherit;color:var(--text);background:#1c2a43;border:1px solid var(--line);padding:8px 12px;border-radius:8px;cursor:pointer}button:hover,button.active{background:#2d4770;border-color:var(--blue)}input{background:var(--panel);color:var(--text);border:1px solid var(--line);padding:9px 12px;border-radius:8px;min-width:210px;font:inherit}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.module{display:flex;flex-direction:column;min-width:0;background:var(--panel);border:1px solid var(--line);border-top:3px solid var(--blue);border-radius:12px;padding:19px}.module.validado{border-top-color:var(--green)}.module.pendente{border-top-color:var(--amber)}.top{display:flex;gap:8px;align-items:center;justify-content:space-between}.number{font-weight:800;font-size:22px;color:var(--blue)}.badge{font-size:11px;border-radius:20px;padding:5px 8px;background:#243952;color:var(--blue);font-weight:700}.validado .badge{color:var(--green);background:#163a34}.pendente .badge{color:var(--amber);background:#453322}h2{font-size:19px;line-height:1.26;margin:12px 0 3px}.evidence{font-weight:700;color:var(--green);margin-top:7px}.pending{font-size:13px;flex:1}.command{display:flex;gap:6px;align-items:center;background:#0c1626;border-radius:7px;padding:8px;margin:9px 0 12px;min-width:0}code{font-size:11px;overflow-wrap:anywhere;flex:1;color:#d0e7ff}.copy{font-size:11px;padding:6px}a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}.history{padding:22px;background:var(--panel);border:1px solid var(--line);border-radius:12px;margin-top:26px}.history ul{list-style:none;padding:0}.history li{display:flex;gap:12px;border-top:1px solid var(--line);padding:12px 0}time{color:var(--blue);min-width:110px;font-size:12px}[hidden]{display:none!important}@media(max-width:950px){.grid{grid-template-columns:repeat(2,1fr)}.metrics{grid-template-columns:repeat(2,1fr)}}@media(max-width:610px){main{padding:16px}header{display:block}.live{display:inline-block;margin-top:10px}.grid{grid-template-columns:1fr}.metrics{gap:8px}.metric{padding:12px}.metric strong{font-size:25px}}
+</style></head><body><main><header><div><div class="brand">FilaFácil Logística · Mundo Dev</div><h1>Painel de evolução</h1><p>Uma trilha, dez módulos, um projeto. Estado verificável do desenvolvimento.</p></div><div class="live">● Registro local<br><small>2026-12-29T19:57:43-03:00</small></div></header>
+<section class="metrics"><div class="metric"><small>PDFs analisados</small><strong>10</strong>100 páginas</div><div class="metric"><small>Módulos com código local</small><strong>10/10</strong>não significa aprovação externa</div><div class="metric"><small>Testes integrados</small><strong>75/75</strong>aprovado</div><div class="metric"><small>Estado dos módulos</small><strong>4 · 3 · 3</strong>locais · simulação · externo</div></section>
+<div class="notice"><b>Limites da validação:</b> Sem cloud real, credenciais lidas em testes, compras, push ou alterações no banco original. Resultados externos não comprovados.</div>
+<div class="filters"><button class="active" data-filter="todos">Todos</button><button data-filter="validado">Validados localmente</button><button data-filter="simulado">Simulados</button><button data-filter="pendente">Pendências externas</button><input id="busca" placeholder="Buscar módulo ou recurso" aria-label="Buscar"></div>
+<div class="grid"><article class="module validado" data-state="validado">
+<div class="top"><span class="number">01</span><span class="badge">Validado localmente</span></div>
+<h2>Fundamentos</h2><p>CRUD em JSON, filtros, status e resumo com map/filter/reduce.</p>
+<div class="evidence">6 testes compartilhados com 02 e 04</div>
+<p class="pending"><b>Próximo passo / limite:</b> Nenhuma pendência local identificada.</p>
+<div class="command"><code>python -m filafacil.fundamentos --modo basico</code><button class="copy" type="button">Copiar</button></div>
+<a href="01-fundamentos/IMPLEMENTACAO.md">Abrir documentação →</a>
+</article><article class="module validado" data-state="validado">
+<div class="top"><span class="number">02</span><span class="badge">Validado localmente</span></div>
+<h2>Software intermediário</h2><p>ViaCEP assíncrona mock, persistência async, estado central e erros.</p>
+<div class="evidence">6 testes compartilhados</div>
+<p class="pending"><b>Próximo passo / limite:</b> ViaCEP real é opcional e não foi chamada.</p>
+<div class="command"><code>python -m filafacil.fundamentos --modo intermediario</code><button class="copy" type="button">Copiar</button></div>
+<a href="01-fundamentos/IMPLEMENTACAO.md">Abrir documentação →</a>
+</article><article class="module validado" data-state="validado">
+<div class="top"><span class="number">03</span><span class="badge">Validado localmente</span></div>
+<h2>Banco de dados básico</h2><p>SQLite/SQLAlchemy, CRUD, filtros combináveis e validação.</p>
+<div class="evidence">26 testes do núcleo</div>
+<p class="pending"><b>Próximo passo / limite:</b> Histórico Git e dados originais preservados.</p>
+<div class="command"><code>python main.py</code><button class="copy" type="button">Copiar</button></div>
+<a href="00-ESTRUTURA-E-REQUISITOS.md">Abrir documentação →</a>
+</article><article class="module validado" data-state="validado">
+<div class="top"><span class="number">04</span><span class="badge">Validado localmente</span></div>
+<h2>Design de software</h2><p>Controller, service e repository; separação entre modo JSON e ORM.</p>
+<div class="evidence">6 testes compartilhados</div>
+<p class="pending"><b>Próximo passo / limite:</b> Nenhuma pendência local identificada.</p>
+<div class="command"><code>python -m filafacil.fundamentos --modo basico</code><button class="copy" type="button">Copiar</button></div>
+<a href="01-fundamentos/IMPLEMENTACAO.md">Abrir documentação →</a>
+</article><article class="module pendente" data-state="pendente">
+<div class="top"><span class="number">05</span><span class="badge">Local pronto · etapa externa pendente</span></div>
+<h2>DevOps Fundamentals</h2><p>Validador de manifestos JSON/CSV, relatório, ZIP determinístico e CI.</p>
+<div class="evidence">12 testes</div>
+<p class="pending"><b>Próximo passo / limite:</b> Workflow configurado; execução no GitHub, tag e publicação ainda pendentes.</p>
+<div class="command"><code>python -m filafacil.manifestos docs/05-devops/manifesto-reprovado.csv</code><button class="copy" type="button">Copiar</button></div>
+<a href="05-devops/README.md">Abrir documentação →</a>
+</article><article class="module simulado" data-state="simulado">
+<div class="top"><span class="number">06</span><span class="badge">Validado em simulação</span></div>
+<h2>Modelos e inferência</h2><p>JSON Schema, roteamento, retry, fallback, ferramentas mock e avaliação.</p>
+<div class="evidence">7 testes · 12 casos</div>
+<p class="pending"><b>Próximo passo / limite:</b> Perfis simulados: 100% JSON válido; 91,67% campos; 10/12 casos corretos. Comparação real não executada.</p>
+<div class="command"><code>python -m filafacil.ai.inferencia --avaliar</code><button class="copy" type="button">Copiar</button></div>
+<a href="06-modelos-inferencia/IMPLEMENTACAO.md">Abrir documentação →</a>
+</article><article class="module simulado" data-state="simulado">
+<div class="top"><span class="number">07</span><span class="badge">Validado em simulação</span></div>
+<h2>Prompt engineering</h2><p>5 prompts versionados, few-shot, memória contextual, grounding e rubrica.</p>
+<div class="evidence">8 testes</div>
+<p class="pending"><b>Próximo passo / limite:</b> Fluxo mock sem chamadas reais a modelos.</p>
+<div class="command"><code>python -m filafacil.ai.prompts</code><button class="copy" type="button">Copiar</button></div>
+<a href="07-prompt-engineering/README.md">Abrir documentação →</a>
+</article><article class="module pendente" data-state="pendente">
+<div class="top"><span class="number">08</span><span class="badge">Local pronto · etapa externa pendente</span></div>
+<h2>Cloud para backend</h2><p>API de docas, conflitos, status, anexos, banco isolado e health.</p>
+<div class="evidence">5 testes compartilhados com 09</div>
+<p class="pending"><b>Próximo passo / limite:</b> Cloud real, IAM, LB, autoscaling e banco gerenciado aguardam autorização.</p>
+<div class="command"><code>python -m uvicorn filafacil.backend.api:create_app --factory --host 127.0.0.1 --port 8001</code><button class="copy" type="button">Copiar</button></div>
+<a href="08-cloud-backend/IMPLEMENTACAO.md">Abrir documentação →</a>
+</article><article class="module simulado" data-state="simulado">
+<div class="top"><span class="number">09</span><span class="badge">Validado em simulação</span></div>
+<h2>DevOps para backend</h2><p>API de janelas v1/v2, logs, health, CI e rollback blue-green local.</p>
+<div class="evidence">5 testes compartilhados</div>
+<p class="pending"><b>Próximo passo / limite:</b> Pipeline remoto e encaminhamento de tráfego real não realizados.</p>
+<div class="command"><code>python -m filafacil.backend.bluegreen</code><button class="copy" type="button">Copiar</button></div>
+<a href="09-devops-backend/IMPLEMENTACAO.md">Abrir documentação →</a>
+</article><article class="module pendente" data-state="pendente">
+<div class="top"><span class="number">10</span><span class="badge">Local pronto · etapa externa pendente</span></div>
+<h2>Cloud Fundamentals</h2><p>Demo HTTP sintética, storage local, adaptador S3 mock, Dockerfile e estimativa.</p>
+<div class="evidence">8 testes</div>
+<p class="pending"><b>Próximo passo / limite:</b> Build Docker externo, deploy e object storage real aguardam autorização.</p>
+<div class="command"><code>python -m filafacil.cloud</code><button class="copy" type="button">Copiar</button></div>
+<a href="10-cloud-fundamentals/IMPLEMENTACAO.md">Abrir documentação →</a>
+</article></div><section class="history"><h2>Histórico verificável</h2><ul><li><time>2026-12-29T19:57:43-03:00</time><span>Nova execução: 75 aprovados; resultado ok. </span></li><li><time>2026-12-29T19:56:30-03:00</time><span>Nova execução: 75 aprovados; resultado ok. </span></li><li><time>29/12 19:54</time><span>72 testes integrados aprovados; três testes extras de isolamento de IA elevaram para 75.</span></li><li><time>29/12 19:52</time><span>Fundamentos, ORM, manifestos, inferência, prompts, docas/janelas e cloud local implementados.</span></li><li><time>29/12 19:47</time><span>Estrutura em camadas e 10 PDFs organizados; 17 testes aprovados.</span></li></ul><p>O painel é atualizado pelo comando <code>python -m filafacil.progresso --testar</code>. A página recarrega a cada 30 segundos. O status dos módulos exige registro explícito de uma nova validação; não avança sozinho.</p></section></main>
+<script>let st='todos';const cards=[...document.querySelectorAll('.module')],input=document.querySelector('#busca');function atualizar(){const q=input.value.toLowerCase();for(const c of cards)c.hidden=!((st==='todos'||c.dataset.state===st)&&c.textContent.toLowerCase().includes(q))}document.querySelectorAll('[data-filter]').forEach(b=>b.onclick=()=>{st=b.dataset.filter;document.querySelectorAll('[data-filter]').forEach(x=>x.classList.toggle('active',x===b));atualizar()});input.oninput=atualizar;document.querySelectorAll('.copy').forEach(b=>b.onclick=async()=>{const v=b.previousElementSibling.textContent;try{await navigator.clipboard.writeText(v);b.textContent='Copiado'}catch{const t=document.createElement('textarea');t.value=v;document.body.appendChild(t);t.select();document.execCommand('copy');t.remove();b.textContent='Copiado'}setTimeout(()=>b.textContent='Copiar',1200)})</script></body></html>

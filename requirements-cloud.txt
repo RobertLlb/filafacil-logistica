@@ -1,0 +1,5 @@
+# Dependências mínimas da demo independente de dados reais.
+fastapi==0.138.1
+uvicorn==0.49.0
+# Opcional para o adaptador de armazenamento externo autorizado.
+boto3>=1.40,<2

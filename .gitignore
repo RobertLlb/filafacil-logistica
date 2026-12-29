@@ -2,3 +2,11 @@ __pycache__/
 *.db
 .env
 .pytest_cache/
+.docs/*
+/docs/**/*.pdf
+.venv/
+*.db-wal
+*.db-shm
+/anexos-backend/
+/runtime/
+/artifacts/

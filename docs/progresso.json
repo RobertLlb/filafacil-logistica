@@ -1,0 +1,135 @@
+{
+  "atualizado": "2026-12-29T19:57:43-03:00",
+  "pdfs": 10,
+  "paginas": 100,
+  "testes": {
+    "aprovados": 75,
+    "total": 75,
+    "resultado": "aprovado"
+  },
+  "modulos": [
+    {
+      "id": "01",
+      "nome": "Fundamentos",
+      "estado": "validado",
+      "entrega": "CRUD em JSON, filtros, status e resumo com map/filter/reduce.",
+      "evidencia": "6 testes compartilhados com 02 e 04",
+      "pendencia": "Nenhuma pendência local identificada.",
+      "documentacao": "01-fundamentos/IMPLEMENTACAO.md",
+      "comando": "python -m filafacil.fundamentos --modo basico"
+    },
+    {
+      "id": "02",
+      "nome": "Software intermediário",
+      "estado": "validado",
+      "entrega": "ViaCEP assíncrona mock, persistência async, estado central e erros.",
+      "evidencia": "6 testes compartilhados",
+      "pendencia": "ViaCEP real é opcional e não foi chamada.",
+      "documentacao": "01-fundamentos/IMPLEMENTACAO.md",
+      "comando": "python -m filafacil.fundamentos --modo intermediario"
+    },
+    {
+      "id": "03",
+      "nome": "Banco de dados básico",
+      "estado": "validado",
+      "entrega": "SQLite/SQLAlchemy, CRUD, filtros combináveis e validação.",
+      "evidencia": "26 testes do núcleo",
+      "pendencia": "Histórico Git e dados originais preservados.",
+      "documentacao": "00-ESTRUTURA-E-REQUISITOS.md",
+      "comando": "python main.py"
+    },
+    {
+      "id": "04",
+      "nome": "Design de software",
+      "estado": "validado",
+      "entrega": "Controller, service e repository; separação entre modo JSON e ORM.",
+      "evidencia": "6 testes compartilhados",
+      "pendencia": "Nenhuma pendência local identificada.",
+      "documentacao": "01-fundamentos/IMPLEMENTACAO.md",
+      "comando": "python -m filafacil.fundamentos --modo basico"
+    },
+    {
+      "id": "05",
+      "nome": "DevOps Fundamentals",
+      "estado": "pendente",
+      "entrega": "Validador de manifestos JSON/CSV, relatório, ZIP determinístico e CI.",
+      "evidencia": "12 testes",
+      "pendencia": "Workflow configurado; execução no GitHub, tag e publicação ainda pendentes.",
+      "documentacao": "05-devops/README.md",
+      "comando": "python -m filafacil.manifestos docs/05-devops/manifesto-reprovado.csv"
+    },
+    {
+      "id": "06",
+      "nome": "Modelos e inferência",
+      "estado": "simulado",
+      "entrega": "JSON Schema, roteamento, retry, fallback, ferramentas mock e avaliação.",
+      "evidencia": "7 testes · 12 casos",
+      "pendencia": "Perfis simulados: 100% JSON válido; 91,67% campos; 10/12 casos corretos. Comparação real não executada.",
+      "documentacao": "06-modelos-inferencia/IMPLEMENTACAO.md",
+      "comando": "python -m filafacil.ai.inferencia --avaliar"
+    },
+    {
+      "id": "07",
+      "nome": "Prompt engineering",
+      "estado": "simulado",
+      "entrega": "5 prompts versionados, few-shot, memória contextual, grounding e rubrica.",
+      "evidencia": "8 testes",
+      "pendencia": "Fluxo mock sem chamadas reais a modelos.",
+      "documentacao": "07-prompt-engineering/README.md",
+      "comando": "python -m filafacil.ai.prompts"
+    },
+    {
+      "id": "08",
+      "nome": "Cloud para backend",
+      "estado": "pendente",
+      "entrega": "API de docas, conflitos, status, anexos, banco isolado e health.",
+      "evidencia": "5 testes compartilhados com 09",
+      "pendencia": "Cloud real, IAM, LB, autoscaling e banco gerenciado aguardam autorização.",
+      "documentacao": "08-cloud-backend/IMPLEMENTACAO.md",
+      "comando": "python -m uvicorn filafacil.backend.api:create_app --factory --host 127.0.0.1 --port 8001"
+    },
+    {
+      "id": "09",
+      "nome": "DevOps para backend",
+      "estado": "simulado",
+      "entrega": "API de janelas v1/v2, logs, health, CI e rollback blue-green local.",
+      "evidencia": "5 testes compartilhados",
+      "pendencia": "Pipeline remoto e encaminhamento de tráfego real não realizados.",
+      "documentacao": "09-devops-backend/IMPLEMENTACAO.md",
+      "comando": "python -m filafacil.backend.bluegreen"
+    },
+    {
+      "id": "10",
+      "nome": "Cloud Fundamentals",
+      "estado": "pendente",
+      "entrega": "Demo HTTP sintética, storage local, adaptador S3 mock, Dockerfile e estimativa.",
+      "evidencia": "8 testes",
+      "pendencia": "Build Docker externo, deploy e object storage real aguardam autorização.",
+      "documentacao": "10-cloud-fundamentals/IMPLEMENTACAO.md",
+      "comando": "python -m filafacil.cloud"
+    }
+  ],
+  "historico": [
+    {
+      "hora": "29/12 19:47",
+      "evento": "Estrutura em camadas e 10 PDFs organizados; 17 testes aprovados."
+    },
+    {
+      "hora": "29/12 19:52",
+      "evento": "Fundamentos, ORM, manifestos, inferência, prompts, docas/janelas e cloud local implementados."
+    },
+    {
+      "hora": "29/12 19:54",
+      "evento": "72 testes integrados aprovados; três testes extras de isolamento de IA elevaram para 75."
+    },
+    {
+      "hora": "2026-12-29T19:56:30-03:00",
+      "evento": "Nova execução: 75 aprovados; resultado ok. "
+    },
+    {
+      "hora": "2026-12-29T19:57:43-03:00",
+      "evento": "Nova execução: 75 aprovados; resultado ok. "
+    }
+  ],
+  "restricoes": "Sem cloud real, credenciais lidas em testes, compras, push ou alterações no banco original. Resultados externos não comprovados."
+}
