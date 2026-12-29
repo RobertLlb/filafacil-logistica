@@ -21,3 +21,15 @@ def perguntar_ia(pergunta, contexto):
         contents=prompt,
     )
     return resposta.text
+
+def gerar_embedding(texto):
+
+    resultado = cliente.models.embed_content(
+
+        model="gemini-embedding-001",
+
+        contents=texto,
+
+    )
+
+    return resultado.embeddings[0].values
