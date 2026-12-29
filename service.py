@@ -50,3 +50,22 @@ def mudar_status(coleta_id, novo_status):
 def remover_coleta(coleta_id):
     if not repository.deletar(coleta_id):
         raise ValueError(f"Coleta #{coleta_id} não encontrada.")
+
+def resumo_operacional():
+    coletas = repository.listar_todas()
+
+    por_status = {}
+    por_prioridade = {}
+    total_pacotes = 0
+
+    for coleta in coletas:
+        por_status[coleta.status] = por_status.get(coleta.status, 0) + 1
+        por_prioridade[coleta.prioridade] = por_prioridade.get(coleta.prioridade, 0) + 1
+        total_pacotes += coleta.quantidade_pacotes
+
+    return {
+        "total_coletas": len(coletas),
+        "total_pacotes": total_pacotes,
+        "por_status": por_status,
+        "por_prioridade": por_prioridade,
+    }
