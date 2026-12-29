@@ -1,7 +1,7 @@
 from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel
 from assistente import perguntar_ia
-
+from rag import responder_com_documentos
 
 
 import integracao
@@ -94,3 +94,15 @@ def assistente(dados: PerguntaEntrada):
     contexto = "\n".join(str(coleta) for coleta in coletas)
     resposta = perguntar_ia(dados.pergunta, contexto)
     return {"pergunta": dados.pergunta, "resposta": resposta}
+
+
+
+
+
+
+@app.post("/assistente/documentos")
+def assistente_documentos(dados: PerguntaEntrada):
+
+    resultado = responder_com_documentos(dados.pergunta)
+
+    return {"pergunta": dados.pergunta, **resultado}

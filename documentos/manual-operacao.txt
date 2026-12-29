@@ -1,0 +1,11 @@
+Política de prioridades da FilaFácil Logística
+
+Coletas de prioridade alta devem ser despachadas no mesmo dia do cadastro, antes das 16h. Se não for possível, o atendente deve avisar o cliente e registrar o motivo no sistema.
+
+Coletas de prioridade média são despachadas em até dois dias úteis. Coletas de prioridade baixa em até cinco dias úteis.
+
+O limite por veículo é de 40 pacotes ou 300 kg, o que for atingido primeiro. Coletas acima do limite devem ser divididas em duas rotas.
+
+Em caso de endereço não localizado, o motorista deve tentar contato telefônico duas vezes antes de retornar à base. A coleta volta para o status pendente com observação do ocorrido.
+
+Coletas canceladas pelo cliente após o despacho geram taxa de 30% do valor do frete. Cancelamentos antes do despacho são gratuitos.
