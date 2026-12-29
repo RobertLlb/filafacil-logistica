@@ -1,0 +1,4 @@
+pacote,rota,veiculo,responsavel,status
+P001,R01,FICTICIO-01,Operador A,pendente
+P001,,FICTICIO-02,,pendente
+P003,R03,,Operador C,

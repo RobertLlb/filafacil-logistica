@@ -1,0 +1,20 @@
+name: Backend acadêmico
+on:
+  push:
+  pull_request:
+jobs:
+  build-test-deploy-simulado:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.14"
+      - run: python -m pip install -r requirements-dev.txt
+      - run: python -m compileall -q filafacil/backend
+      - run: python -m pytest tests/test_backend.py -q
+      - run: python -m filafacil.backend.bluegreen > bluegreen.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: bluegreen-simulado
+          path: bluegreen.json

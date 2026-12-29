@@ -1,0 +1,4 @@
+[
+  {"pacote": "P001", "rota": "R01", "veiculo": "FICTICIO-01", "responsavel": "Operador A", "status": "pendente"},
+  {"pacote": "P002", "rota": "R01", "veiculo": "FICTICIO-01", "responsavel": "Operador B", "status": "em_rota"}
+]

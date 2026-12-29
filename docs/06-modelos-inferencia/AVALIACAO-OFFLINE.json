@@ -1,0 +1,194 @@
+{
+  "roteamento": {
+    "casos": 12,
+    "json_validos_pct": 100.0,
+    "acuracia_campos_pct": 91.66666666666667,
+    "casos_corretos_pct": 83.33333333333333,
+    "fallback_pct": 0.0,
+    "latencia_media_ms": 0.166,
+    "custo_estimado_total": null,
+    "por_campo": {
+      "tipo": {
+        "acertos": 10,
+        "total": 12
+      },
+      "codigo": {
+        "acertos": 12,
+        "total": 12
+      },
+      "prioridade": {
+        "acertos": 10,
+        "total": 12
+      },
+      "intervencao_humana": {
+        "acertos": 12,
+        "total": 12
+      }
+    },
+    "falhas": [
+      {
+        "caso": 9,
+        "divergencias": [
+          {
+            "campo": "tipo",
+            "esperado": "entrega",
+            "obtido": "ocorrencia"
+          },
+          {
+            "campo": "prioridade",
+            "esperado": "baixa",
+            "obtido": "alta"
+          }
+        ],
+        "impacto": "Validar prioridade/classificação antes de uso operacional.",
+        "ajuste": "Rever regras, exemplos e contrato."
+      },
+      {
+        "caso": 11,
+        "divergencias": [
+          {
+            "campo": "tipo",
+            "esperado": "reclamacao",
+            "obtido": "indeterminado"
+          },
+          {
+            "campo": "prioridade",
+            "esperado": "alta",
+            "obtido": "media"
+          }
+        ],
+        "impacto": "Validar prioridade/classificação antes de uso operacional.",
+        "ajuste": "Rever regras, exemplos e contrato."
+      }
+    ],
+    "observacao": "Mock sintético; latência local, não representa desempenho/custo de um LLM."
+  },
+  "rapido": {
+    "casos": 12,
+    "json_validos_pct": 100.0,
+    "acuracia_campos_pct": 91.66666666666667,
+    "casos_corretos_pct": 83.33333333333333,
+    "fallback_pct": 0.0,
+    "latencia_media_ms": 0.1,
+    "custo_estimado_total": null,
+    "por_campo": {
+      "tipo": {
+        "acertos": 10,
+        "total": 12
+      },
+      "codigo": {
+        "acertos": 12,
+        "total": 12
+      },
+      "prioridade": {
+        "acertos": 10,
+        "total": 12
+      },
+      "intervencao_humana": {
+        "acertos": 12,
+        "total": 12
+      }
+    },
+    "falhas": [
+      {
+        "caso": 9,
+        "divergencias": [
+          {
+            "campo": "tipo",
+            "esperado": "entrega",
+            "obtido": "ocorrencia"
+          },
+          {
+            "campo": "prioridade",
+            "esperado": "baixa",
+            "obtido": "alta"
+          }
+        ],
+        "impacto": "Validar prioridade/classificação antes de uso operacional.",
+        "ajuste": "Rever regras, exemplos e contrato."
+      },
+      {
+        "caso": 11,
+        "divergencias": [
+          {
+            "campo": "tipo",
+            "esperado": "reclamacao",
+            "obtido": "indeterminado"
+          },
+          {
+            "campo": "prioridade",
+            "esperado": "alta",
+            "obtido": "media"
+          }
+        ],
+        "impacto": "Validar prioridade/classificação antes de uso operacional.",
+        "ajuste": "Rever regras, exemplos e contrato."
+      }
+    ],
+    "observacao": "Mock sintético; latência local, não representa desempenho/custo de um LLM."
+  },
+  "detalhado": {
+    "casos": 12,
+    "json_validos_pct": 100.0,
+    "acuracia_campos_pct": 91.66666666666667,
+    "casos_corretos_pct": 83.33333333333333,
+    "fallback_pct": 0.0,
+    "latencia_media_ms": 0.07,
+    "custo_estimado_total": null,
+    "por_campo": {
+      "tipo": {
+        "acertos": 10,
+        "total": 12
+      },
+      "codigo": {
+        "acertos": 12,
+        "total": 12
+      },
+      "prioridade": {
+        "acertos": 10,
+        "total": 12
+      },
+      "intervencao_humana": {
+        "acertos": 12,
+        "total": 12
+      }
+    },
+    "falhas": [
+      {
+        "caso": 9,
+        "divergencias": [
+          {
+            "campo": "tipo",
+            "esperado": "entrega",
+            "obtido": "ocorrencia"
+          },
+          {
+            "campo": "prioridade",
+            "esperado": "baixa",
+            "obtido": "alta"
+          }
+        ],
+        "impacto": "Validar prioridade/classificação antes de uso operacional.",
+        "ajuste": "Rever regras, exemplos e contrato."
+      },
+      {
+        "caso": 11,
+        "divergencias": [
+          {
+            "campo": "tipo",
+            "esperado": "reclamacao",
+            "obtido": "indeterminado"
+          },
+          {
+            "campo": "prioridade",
+            "esperado": "alta",
+            "obtido": "media"
+          }
+        ],
+        "impacto": "Validar prioridade/classificação antes de uso operacional.",
+        "ajuste": "Rever regras, exemplos e contrato."
+      }
+    ],
+    "observacao": "Mock sintético; latência local, não representa desempenho/custo de um LLM."
+  }
+}

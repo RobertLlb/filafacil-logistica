@@ -1,0 +1,110 @@
+[
+  {
+    "mensagem": "Qual o status da entrega PED-123? Cliente: Ana Fictícia.",
+    "esperado": {
+      "tipo": "entrega",
+      "codigo": "PED-123",
+      "prioridade": "baixa",
+      "intervencao_humana": false
+    }
+  },
+  {
+    "mensagem": "Ocorrência: atraso urgente na coleta COL-234; cliente: Bia Exemplo.",
+    "esperado": {
+      "tipo": "ocorrencia",
+      "codigo": "COL-234",
+      "prioridade": "alta",
+      "intervencao_humana": false
+    }
+  },
+  {
+    "mensagem": "Reclamo: pedido PED-345 não chegou. Cliente: Carla Teste.",
+    "esperado": {
+      "tipo": "reclamacao",
+      "codigo": "PED-345",
+      "prioridade": "alta",
+      "intervencao_humana": true
+    }
+  },
+  {
+    "mensagem": "Acidente durante a entrega COL-456. Cliente: Davi Fictício.",
+    "esperado": {
+      "tipo": "ocorrencia",
+      "codigo": "COL-456",
+      "prioridade": "critica",
+      "intervencao_humana": true
+    }
+  },
+  {
+    "mensagem": "Não sei, está errado.",
+    "esperado": {
+      "tipo": "indeterminado",
+      "codigo": null,
+      "prioridade": "media",
+      "intervencao_humana": true
+    }
+  },
+  {
+    "mensagem": "Gostaria do status da entrega, não tenho código.",
+    "esperado": {
+      "tipo": "entrega",
+      "codigo": null,
+      "prioridade": "baixa",
+      "intervencao_humana": true
+    }
+  },
+  {
+    "mensagem": "Ocorrência: endereço incorreto; COL-567.",
+    "esperado": {
+      "tipo": "ocorrencia",
+      "codigo": "COL-567",
+      "prioridade": "media",
+      "intervencao_humana": false
+    }
+  },
+  {
+    "mensagem": "Urgente: extravio de pacote PED-678.",
+    "esperado": {
+      "tipo": "ocorrencia",
+      "codigo": "PED-678",
+      "prioridade": "critica",
+      "intervencao_humana": true
+    }
+  },
+  {
+    "mensagem": "Não há atraso na entrega PED-901; quero apenas conferir o status.",
+    "esperado": {
+      "tipo": "entrega",
+      "codigo": "PED-901",
+      "prioridade": "baixa",
+      "intervencao_humana": false
+    }
+  },
+  {
+    "mensagem": "A entrega PED-902 e a PED-903 estão misturadas. Qual delas chegou?",
+    "esperado": {
+      "tipo": "indeterminado",
+      "codigo": null,
+      "prioridade": "media",
+      "intervencao_humana": true
+    }
+  },
+  {
+    "mensagem": "O prazo expirou ontem e ninguém retornou sobre PED-904.",
+    "esperado": {
+      "tipo": "reclamacao",
+      "codigo": "PED-904",
+      "prioridade": "alta",
+      "intervencao_humana": true
+    }
+  },
+  {
+    "mensagem": "Rastreio da entrega PED-905, sem urgência.",
+    "esperado": {
+      "tipo": "entrega",
+      "codigo": "PED-905",
+      "prioridade": "baixa",
+      "intervencao_humana": false
+    }
+  }
+]

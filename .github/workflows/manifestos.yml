@@ -1,0 +1,27 @@
+name: Manifestos - CI e artefato
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  validar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.14'
+      - name: Instalar dependência de teste
+        run: python -m pip install pytest==8.4.2
+      - name: Validar sintaxe
+        run: python -m compileall -q filafacil/manifestos
+      - name: Testes automatizados
+        run: python -m pytest -q tests/test_manifestos.py
+      - name: Validação do manifesto sintético
+        run: python -m filafacil.manifestos docs/05-devops/manifesto-aprovado.json
+      - name: Gerar pacote
+        run: python -m filafacil.manifestos.artefato artifacts/manifestos.zip
+      - name: Disponibilizar artefato de CI
+        uses: actions/upload-artifact@v4
+        with:
+          name: manifestos
+          path: artifacts/manifestos.zip
