@@ -36,3 +36,18 @@ O banco filafacil.db é criado automaticamente na primeira execução.
 - Desenvolvimento em branch com Pull Request
 
 Para rodar os testes: py -m pytest -v
+
+
+## API REST com FastAPI
+
+Além do terminal, o sistema roda como API:
+
+Instale: py -m pip install fastapi uvicorn
+
+Suba o servidor: py -m uvicorn api:app --reload
+
+Documentação interativa: http://127.0.0.1:8000/docs
+
+Endpoints: GET /coletas, POST /coletas, PATCH /coletas/{id}/status,
+DELETE /coletas/{id} e GET /resumo.
+
