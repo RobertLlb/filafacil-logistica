@@ -12,6 +12,15 @@ def test_buscar_trechos_encontra_manual():
 
 
 def test_pergunta_fora_do_manual(monkeypatch):
-    monkeypatch.setattr(rag, "buscar_trechos", lambda pergunta: [])
+    monkeypatch.setattr(rag, "buscar_trechos_semantico", lambda pergunta: [])
     resultado = rag.responder_com_documentos("qualquer pergunta")
     assert resultado["fontes"] == []
+
+def test_similaridade_vetores_iguais():
+    assert rag.similaridade([1, 0], [1, 0]) == 1
+
+
+def test_similaridade_vetores_diferentes():
+    assert rag.similaridade([1, 0], [0, 1]) == 0
+
+    
