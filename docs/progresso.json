@@ -1,10 +1,10 @@
 {
-  "atualizado": "2026-12-29T19:57:43-03:00",
+  "atualizado": "2026-12-29T21:03:49-03:00",
   "pdfs": 10,
   "paginas": 100,
   "testes": {
-    "aprovados": 75,
-    "total": 75,
+    "aprovados": 107,
+    "total": 107,
     "resultado": "aprovado"
   },
   "modulos": [
@@ -63,8 +63,8 @@
       "nome": "Modelos e inferência",
       "estado": "simulado",
       "entrega": "JSON Schema, roteamento, retry, fallback, ferramentas mock e avaliação.",
-      "evidencia": "7 testes · 12 casos",
-      "pendencia": "Perfis simulados: 100% JSON válido; 91,67% campos; 10/12 casos corretos. Comparação real não executada.",
+      "evidencia": "7 testes de inferência + 3 de diagnóstico Gemini; HTTP 200, catálogo com 75 modelos",
+      "pendencia": "Perfis simulados: 100% JSON válido, 91,67% campos, 10/12 casos corretos. Chave/API conectadas; inferência real depende da confirmação do plano gratuito.",
       "documentacao": "06-modelos-inferencia/IMPLEMENTACAO.md",
       "comando": "python -m filafacil.ai.inferencia --avaliar"
     },
@@ -102,10 +102,10 @@
       "id": "10",
       "nome": "Cloud Fundamentals",
       "estado": "pendente",
-      "entrega": "Demo HTTP sintética, storage local, adaptador S3 mock, Dockerfile e estimativa.",
-      "evidencia": "8 testes",
-      "pendencia": "Build Docker externo, deploy e object storage real aguardam autorização.",
-      "documentacao": "10-cloud-fundamentals/IMPLEMENTACAO.md",
+      "entrega": "Demo HTTP sintética, storage local, adaptador S3 mock, Dockerfile; validada também no computador Linux cloud.",
+      "evidencia": "8 testes locais + 4 verificações de execução HTTP/storage em Linux cloud",
+      "pendencia": "Render ainda requer conexão. URL pública, bucket real e build externo não comprovados.",
+      "documentacao": "10-cloud-fundamentals/VALIDACAO-CLOUD-LINUX.md",
       "comando": "python -m filafacil.cloud"
     }
   ],
@@ -129,6 +129,26 @@
     {
       "hora": "2026-12-29T19:57:43-03:00",
       "evento": "Nova execução: 75 aprovados; resultado ok. "
+    },
+    {
+      "hora": "2026-12-29T20:00:31-03:00",
+      "evento": "Cloud Linux: API e relatório sintético verificados; storage simulado com hash íntegro. Deploy público depende da conexão Render."
+    },
+    {
+      "hora": "2026-12-29T20:10:11-03:00",
+      "evento": "Gemini: chave autenticada, HTTP 200, 75 modelos no catálogo. Relatório dos 78 testes aprovados publicado localmente, sem geração de tokens."
+    },
+    {
+      "hora": "2026-12-29T20:28:04-03:00",
+      "evento": "Interface visual local e página dedicada de pátio 3D/mapa integradas; QA real Chrome com dados fictícios, 85 testes aprovados."
+    },
+    {
+      "hora": "2026-12-29T20:41:19-03:00",
+      "evento": "Mapa geográfico com 27 UFs IBGE locais, rota por coleta persistida, marcadores/seta e cartões da IA. QA interativa sintética e 94 testes aprovados."
+    },
+    {
+      "hora": "2026-12-29T21:03:49-03:00",
+      "evento": "Cadastro reutilizável de pontos com CEP validado e coordenadas confirmadas; criação automática de rota e vínculo da base pátio. Consulta pública CEP verificada, QA interativa sintética e 107 testes aprovados."
     }
   ],
   "restricoes": "Sem cloud real, credenciais lidas em testes, compras, push ou alterações no banco original. Resultados externos não comprovados."

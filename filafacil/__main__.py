@@ -14,6 +14,7 @@ COMANDOS={
  "backend":["-m","uvicorn","filafacil.backend.api:create_app","--factory","--host","127.0.0.1","--port","8001"],
  "bluegreen":["-m","filafacil.backend.bluegreen"],
  "cloud":["-m","filafacil.cloud"],
+ "interface":["-m","filafacil.ui"],
  "painel":["-m","filafacil.progresso","--abrir"],
  "testar":["-m","filafacil.progresso","--testar"]
 }
