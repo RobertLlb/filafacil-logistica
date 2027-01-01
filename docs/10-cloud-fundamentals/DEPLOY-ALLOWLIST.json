@@ -1,0 +1,17 @@
+{
+  "escopo": "somente demo sintética",
+  "arquivos_sha256": {
+    "filafacil/__init__.py": "3065e528519a3db285b2a189bdd1ed590ffc0cf5ad09015c6872223b9981680d",
+    "filafacil/config.py": "f45576d4777148d0eac5de11989bcb02122a3c173fd3c61837284c153af921b6",
+    "filafacil/cloud/__init__.py": "53fae9017fe7103c96fae3ba071fc52233cd0d09caa359989e912826fc3b879b",
+    "filafacil/cloud/app.py": "0641f86b72fe45f3372371c761b63ec631f0099f4eb35a0cf45ca6605d600386",
+    "filafacil/cloud/storage.py": "6be393bef5c987dfb52ec6a3e648848c8bf58feb774bcf85abe1f4659ea32bb6",
+    "filafacil/cloud/relatorio.py": "dd045f74f9485920dda82ddf18f255bc8179c16d41361323b89ebdce49b12815",
+    "filafacil/cloud/__main__.py": "5dd2fb5ba1151a6533358b77705f5227d29870edc3ebdb5006ed3513347723fc",
+    "filafacil/manifestos/__init__.py": "dd3a9b90cca8dba26c29597fae272aa97045f5332811b0172e6e31e83f227c8d",
+    "filafacil/manifestos/validador.py": "7c92a3d9ae2e755e5bf8738b993c514696da5535f864ff030077e54badb9aacf",
+    "tests/test_cloud_fundamentos.py": "6b00d7c52a1291a0361d1e4e17bffd40fa118675d7fec8b223df4d2dca528b3c",
+    "requirements-cloud.txt": "5901bae5bc8f233b5ecb7e9c8909b83d1c88f547ab6fe1e80afe1c8a7db9ee48",
+    "Dockerfile.cloud-demo": "d0b6169e5287d6610807bba1133d99dc946f98a8c24bc9f77f9296abcef806e0"
+  }
+}

@@ -1,0 +1,40 @@
+/* Maquete logística isolada das demais telas do aplicativo. */
+.fs-scene{--fs-ink:#17384d;--fs-muted:#546f7d;--fs-border:#cfdae0;--fs-panel:#f8fbfc;display:block;color:var(--fs-ink);font:inherit}
+.fs-scene .fs-intro{display:flex;justify-content:space-between;align-items:center;gap:16px;margin:0 0 15px}
+.fs-scene h2{font-size:1.25rem;margin:0 0 4px;line-height:1.3}.fs-scene h3{font-size:1rem;margin:0 0 4px}
+.fs-scene p{margin:0;color:var(--fs-muted);font-size:.82rem;line-height:1.5}
+.fs-scene .fs-totals{display:flex;gap:7px;flex-wrap:wrap;font-size:.77rem;font-weight:700}
+.fs-scene .fs-totals span{padding:6px 9px;border:1px solid #c2d9d4;border-radius:5px;background:#e7f4ef;color:#23634e}
+.fs-scene .fs-totals .fs-stat-reserved{border-color:#eacb8a;background:#fff4d9;color:#78551b}
+.fs-scene .fs-grid{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(260px,1fr);gap:13px;align-items:stretch}
+.fs-scene .fs-view,.fs-scene .fs-side{border:1px solid var(--fs-border);background:var(--fs-panel);border-radius:9px;min-width:0;overflow:hidden}
+.fs-scene .fs-canvas{display:block;width:100%;height:clamp(320px,42vw,530px);touch-action:none;cursor:grab;outline:none;background:#e4eef2}
+.fs-scene .fs-canvas:active{cursor:grabbing}.fs-scene .fs-canvas:focus-visible{outline:2px solid #146c94;outline-offset:-3px}
+.fs-scene .fs-toolbar{display:flex;flex-wrap:wrap;gap:5px;padding:8px 11px;border-top:1px solid var(--fs-border);background:#eef4f6}
+.fs-scene .fs-control{border:1px solid #b6c9d1;background:white;color:#23495b;font:inherit;font-size:.82rem;font-weight:700;border-radius:5px;padding:6px 10px;cursor:pointer;min-height:32px}
+.fs-scene .fs-control:hover{background:#e1eff4}.fs-scene .fs-control:focus-visible,.fs-scene .fs-dock:focus-visible{outline:2px solid #166c95;outline-offset:2px}
+.fs-scene .fs-view>.fs-hint{padding:6px 12px 9px;font-size:.72rem}
+.fs-scene .fs-side{padding:14px}
+.fs-scene .fs-map{margin:13px 0 10px;padding:9px;border:1px solid #aebfc8;background:#dbe6e9;border-radius:6px;display:flex;flex-direction:column;gap:2px}
+.fs-scene .fs-warehouse{background:#688b9b;padding:12px 3px;text-align:center;color:#fff;font-size:.7rem;font-weight:750;letter-spacing:.055em;border-radius:3px 3px 0 0}
+.fs-scene .fs-docks{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:2px}
+.fs-scene .fs-dock{min-width:0;padding:5px 0;border:1px solid #568997;background:#d9ebef;color:#254653;border-radius:2px;cursor:pointer;display:flex;flex-direction:column;align-items:center;font:inherit}
+.fs-scene .fs-dock b{font-size:clamp(.42rem,.62vw,.71rem);line-height:1.1}.fs-scene .fs-dock span{font-size:.7rem;margin-top:4px}
+.fs-scene .fs-dock[data-state=agendado]{color:#6c4715;background:#f6d894;border-color:#c38a35}
+.fs-scene .fs-dock[data-state=em_descarga]{color:#144e39;background:#86dcbc;border-color:#29986f}
+.fs-scene .fs-dock[aria-pressed=true]{outline:2px solid #174c65;outline-offset:-2px}
+.fs-scene .fs-yard{background:repeating-linear-gradient(90deg,#d2dadd 0,#d2dadd calc(12.5% - 1px),#f8f8ed calc(12.5% - 1px),#f8f8ed 12.5%);height:45px;text-align:center;display:grid;place-items:center;color:#4a6470;font-size:.6rem;font-weight:650}
+.fs-scene .fs-lane{background:#617d8c;color:white;text-align:center;padding:8px 3px;border-top:1px dashed #eee8be;border-bottom:1px dashed #eee8be;font-size:.75rem;font-weight:700}
+.fs-scene .fs-gate{margin-left:auto;background:#89a6b4;color:#12384b;padding:5px 6px;border:1px solid #6b96a6;font-size:.66rem;font-weight:700}
+.fs-scene .fs-legend{display:flex;flex-wrap:wrap;gap:5px 10px;font-size:.7rem;color:var(--fs-muted);margin:5px 0 12px}
+.fs-scene .fs-legend span{display:inline-flex;gap:4px;align-items:center}
+.fs-scene .fs-legend span:before{display:inline-block;content:'';width:8px;height:8px;background:#77aeb8;border:1px solid #568997;border-radius:2px}
+.fs-scene .fs-legend span[data-state=agendado]:before{background:#e8b557;border-color:#c38a35}.fs-scene .fs-legend span[data-state=em_descarga]:before{background:#55cda7;border-color:#29986f}
+.fs-scene .fs-detail{border-top:1px solid #d3dfe4;padding-top:11px;min-height:80px;max-height:215px;overflow:auto}
+.fs-scene .fs-detail-head{display:flex;align-items:center;justify-content:space-between;gap:6px;margin-bottom:7px}
+.fs-scene .fs-badge{font-size:.68rem;border:1px solid #b7ced7;background:#e9f2f5;padding:3px 6px;border-radius:4px;color:#31596a}
+.fs-scene .fs-badge[data-state=agendado]{color:#78551b;background:#fff4d9;border-color:#eacb8a}.fs-scene .fs-badge[data-state=em_descarga]{color:#23634e;background:#e7f4ef;border-color:#c2d9d4}
+.fs-scene .fs-job{padding:5px 0;border-bottom:1px solid #dbe4e9;display:flex;flex-direction:column;font-size:.79rem;overflow-wrap:anywhere}.fs-scene .fs-job span{font-size:.72rem;color:var(--fs-muted)}
+.fs-scene .fs-unmapped{margin-top:9px;color:#8a4a29;font-size:.72rem;overflow-wrap:anywhere}
+@media(max-width:1000px){.fs-scene .fs-grid{grid-template-columns:1fr}.fs-scene .fs-dock b{font-size:.7rem}.fs-scene .fs-canvas{height:clamp(280px,54vw,470px)}}
+@media(max-width:540px){.fs-scene .fs-intro{align-items:flex-start;flex-direction:column;gap:8px}.fs-scene .fs-side{padding:10px}.fs-scene .fs-canvas{height:290px}.fs-scene .fs-dock b{font-size:.62rem}}

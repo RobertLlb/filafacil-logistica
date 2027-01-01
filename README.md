@@ -26,7 +26,7 @@ de linguagem sobre dados reais.
 - SQLAlchemy — ORM sobre SQLite
 - Google Gemini — modelo de linguagem e embeddings
 - Requests — integração com APIs externas
-- Pytest — 75 testes automatizados isolados
+- Pytest — 107 testes automatizados isolados
 
 ## Arquitetura
 
@@ -135,7 +135,24 @@ A busca acadêmica local está disponível em POST /estudos/buscar no servidor o
 Não utiliza Gemini nem envia os PDFs. O agente operacional é consultivo; mudanças
 de status são feitas explicitamente pela interface ou PATCH /coletas/{id}/status.
 
-**Limites:** 75 testes locais aprovados em 29/12/2026. Inferência e prompts são mocks
+**Limites:** 107 testes locais aprovados em 29/12/2026. Inferência e prompts são mocks
 determinísticos, blue-green é simulação, CI está configurado mas ainda não executado
 no GitHub. Cloud real, comparação de modelos reais e publicação dependem de
-autorização e validação posterior. Nada foi publicado nem enviado a provedor.
+autorização e validação posterior. Nada foi publicado; foi consultado apenas o catálogo Gemini, sem geração real.
+
+### Relatório detalhado e Gemini
+
+    python -m filafacil.relatorio_testes
+    python -m filafacil.ai.gemini_check
+
+[Resultados de todos os testes](docs/RELATORIO-TESTES.html) e [diagnóstico Gemini](docs/06-modelos-inferencia/TESTE-GEMINI.md). O catálogo é uma consulta de metadados; a inferência externa fica opt-in.
+
+## Interface visual
+Abra Abrir FilaFacil.cmd ou execute python -m filafacil interface.
+Central de controle: http://127.0.0.1:41876/
+[Guia da interface](docs/INTERFACE-OPERACIONAL.md). Cenário 3D e mapa ilustrativo,
+ligados aos agendamentos de docas; operação local, sem exposição à internet.
+
+Mapa geográfico das coletas: http://127.0.0.1:41876/?view=mapa. Origem, destino e direção com persistência separada e base IBGE offline; mapa de ruas OSM opcional. IA em cartões legíveis.
+
+Cadastro de pontos logísticos: http://127.0.0.1:41876/?view=pontos — consulte CEP, confirme posição e reutilize os pontos nas coletas, rotas e base do pátio.

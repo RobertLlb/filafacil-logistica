@@ -1,0 +1,19 @@
+{
+  "data": "2026-12-29T20:08:00-03:00",
+  "chave_configurada": true,
+  "autenticado": true,
+  "http": 200,
+  "latencia_ms": 403,
+  "modelos_retornados": 75,
+  "mais_paginas": false,
+  "modelos_relevantes": [
+    "gemini-2.5-flash",
+    "gemini-embedding-001",
+    "gemini-3.5-flash-lite",
+    "gemini-3.5-flash",
+    "gemini-3.8-flash"
+  ],
+  "inferencia_real_testada": false,
+  "nivel_cobranca_confirmado": false,
+  "observacao": "Somente GET /v1beta/models; nenhum prompt ou dado foi enviado."
+}

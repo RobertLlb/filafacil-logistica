@@ -75,3 +75,5 @@ da versão inicial; o painel é a fonte de status após esta rodada.
 - Proteção IA: RAG acadêmico local e agente consultivo, 3 testes.
 - Total integrado: 75 testes aprovados. Cloud real, publicação e CI remoto
   permanecem pendentes; não há alegação de aprovação externa.
+
+Atualização 29/12, 20h09: mais três testes do diagnóstico Gemini, total **78 aprovados**. Consulta real de metadados HTTP 200; geração real e nível de cobrança não verificados. [Relatório detalhado](RELATORIO-TESTES.html).
